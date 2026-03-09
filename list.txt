@@ -1,8 +1,10 @@
-Dish washer
-plates
-spoons
-cups
-scoring pad
-kitchen sink
-serving spoons
-salt shaker 
+Detergents
+Washing powder
+Buckets
+Mopper 
+Bathing soap
+Air freshner
+Dryer
+Vim
+Dettol
+Handwasher
